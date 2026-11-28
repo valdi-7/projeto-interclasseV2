@@ -1,0 +1,6 @@
+{
+  "name": "Projeto Interclasse",
+  "description": "Sistema para marcar partidas, registrar resultados e acompanhar a classificação do interclasse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
